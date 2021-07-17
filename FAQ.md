@@ -14,7 +14,7 @@ NulliusはBob'sやAngel'sあるいは無印のレシピやテクノロジーは 
 
 ## 複雑さの点でNulliusは他の大型MODと比べてどうですか?
 
-Like most overhauls it is significantly more complex than Vanilla, and less complex than Pyanodon's. It's safe to say it would generally be considered more complex than K2 without SE. Beyond that it becomes subjective. Each overhaul has its own design philosophy and feel, and you will see many such differences when playing Nullius.
+他の大改造MODと同じく、無印よりはずっと複雑ですが、Pyanodon'sよりは複雑ではありません。SEなしのK2よりは複雑と考えるのが無難と思われます。そこから先は主観的になるでしょう。大改造MODにはそれぞれ独自の設計哲学とデザイン性があり、Nulliusをプレイするにつれてそれらとの違いが目に付いてくることでしょう。
 
 Nullius is in some respects a streamlined experience, given the level of complexity. It has fewer pure intermediate items/fluids than many other overhauls, however nearly every intermediate has multiple uses, and some have multiple ways to create them, so the web of interactions between recipes can be quite dense. Furthermore, Nullius reuses what would normally be "finished products" as intermediates to a much greater extent. So the number of things used as intermediates is high, it's just that the majority of them are useful in some way in and of themselves. Some items have 2 or even 3 different uses. Nullius does not add a huge array of highly specialized production buildings, rather it adds a moderate number of buildings, the majority of which have a wider range of uses, so it is feasible to carry around the materials you might need for most tasks without hand crafting them.
 
