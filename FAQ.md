@@ -4,11 +4,13 @@
 
 ## Nulliusと互換性のあるMODはどれですか?
 
+(InformaTron内の説明文とほぼ同じなので後回し)
+
 This mod uses different resources, technologies, and recipes, so it does not interact well with other mods that have their own technologies and recipes unless they have specifically been adapted to work with Nullius. Quality of life mods without their own techs and recipes may just work. A select number of mods with technologies have already been ported to work with Nullius, Including Miniloader, Transport Drones, Jetpack, Factorissimo2, LTN - Logistic Train Network, Bob's Adjustable Inserters, Safe Waterfill, Teleporters, Advanced Fluid Handling, Warehousing, Robot Replacer, AAI Signal Transmission, Train Supply Manager (TSM), Induction Charging, Stack Combinator, Text Plates, and Resource Spawner Overhaul (RSO). Others are expected to be added. This compatibility may be added either by Nullius or the other mod.
 
 ## NulliusはBob + Angel MODに依存していますが、これらを拡張するモノなのですか?
 
-Nullius does not use any recipes or technologies from Bob's, Angel's, or Vanilla (with the minor exception of Bob's long inserter tech), nor does it directly use very many unmodified items or structures. Instead, it includes these third party mods almost entirely as graphics assets rather than for gameplay. Nullius has few unique graphics assets and is not a graphical overhaul, however it's a full gameplay overhaul mod that does not simply build on any other overhaul's gameplay.
+NulliusはBob'sやAngel'sあるいは無印のレシピやテクノロジーは (Bob'sのロングアームインサータを除き) 全く使用しません。また、多くのアイテムや構造物を無変更で直接は使用していません。これらのサードパーティ製MODを含んでいるのは、ゲームプレイの変更のためではなく、ほぼグラフィックス素材として使用するためです。Nulliusは固有グラフィックス素材はほとんど含んでおらず、グラフィック面の大改造MODではありません。ゲームプレイの大改造MODであり、他の大改造MODのゲームプレイに単純に建て増すものではありません。
 
 ## 複雑さの点でNulliusは他の大型MODと比べてどうですか?
 
